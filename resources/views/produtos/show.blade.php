@@ -1,17 +1,17 @@
 @extends('layouts.app')
 
 @section('title', 'Novo Produto')
-@section('header', 'Cadastrar Produto')
+
+
 
 @section('content')
 
-<h1>Detalhes do Produto</h1>
 
 
 
+<h1 class="headerCss">Detalhes Produto</h1>
 
-
-<ul class="list-group list-group-flush">
+<ul class="list-group list-group-flush tamanhoPe">
   <li class="list-group-item"><strong>ID:</strong> {{ $produto->id }}</li>
   <li class="list-group-item"><strong>Nome:</strong> {{ $produto->nome }}</li>
   <li class="list-group-item"><strong>Preço:</strong> R$ {{ number_format($produto->preco, 2, ',', '.') }}</li>
@@ -23,6 +23,14 @@
 <a href="{{ route('produtos.index') }}" class="btn btn-primary">← Voltar para lista</a>
 <a href="{{ route('produtos.edit', $produto) }}" class="btn btn-success">✏️ Editar</a>
 
+<style>
+ 
+    ul.list-group.list-group-flush li.list-group-item {
+    display: inline-block;
+    width: auto; /* evita ocupar a linha toda */
+    margin-right: 10px;
+}
+</style>
 @endsection
 
 

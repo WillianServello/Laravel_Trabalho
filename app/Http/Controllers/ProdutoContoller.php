@@ -92,7 +92,7 @@ class ProdutoContoller extends Controller
     /**
      * Remove the specified resource from storage.
      */
-    public function destroy(string $id)
+    public function destroy(Produto $produto)
     {
         $produto->delete();
         return redirect()->route('produtos.index')->with('success', 'Produto excluído!');

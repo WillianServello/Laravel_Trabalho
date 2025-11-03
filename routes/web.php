@@ -28,7 +28,7 @@ Route::post('/produtos', [ProdutoContoller::class, 'store'])->name('produtos.sto
 Route::get('/produtos/{produto}/edit', [ProdutoContoller::class, 'edit'])->name('produtos.edit');
 Route::get('/produtos/{produto}/show', [ProdutoContoller::class, 'show'])->name('produtos.show');
 Route::put('/produtos/{produto}', [ProdutoContoller::class, 'update'])->name('produtos.update');
-Route::delete('/produtos/{produto}', [ProdutoContoller::class, 'update'])->name('produtos.destroy');
+Route::delete('/produtos/{produto}', [ProdutoContoller::class, 'destroy'])->name('produtos.destroy');
 });
 
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
